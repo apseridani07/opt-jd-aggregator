@@ -1,0 +1,28 @@
+companies:
+  # Greenhouse Boards
+  - { name: "Stripe", ats: "greenhouse", slug: "stripe" }
+  - { name: "Airbnb", ats: "greenhouse", slug: "airbnb" }
+  - { name: "Figma", ats: "greenhouse", slug: "figma" }
+  - { name: "Coinbase", ats: "greenhouse", slug: "coinbase" }
+  - { name: "Datadog", ats: "greenhouse", slug: "datadog" }
+  - { name: "Cloudflare", ats: "greenhouse", slug: "cloudflare" }
+  - { name: "Databricks", ats: "greenhouse", slug: "databricks" }
+  - { name: "Instacart", ats: "greenhouse", slug: "instacart" }
+  - { name: "DoorDash", ats: "greenhouse", slug: "doordash" }
+  - { name: "Robinhood", ats: "greenhouse", slug: "robinhood" }
+  - { name: "Reddit", ats: "greenhouse", slug: "reddit" }
+  - { name: "Discord", ats: "greenhouse", slug: "discord" }
+  - { name: "Duolingo", ats: "greenhouse", slug: "duolingo" }
+
+  # Ashby Boards
+  - { name: "OpenAI", ats: "ashby", slug: "openai" }
+  - { name: "Snowflake", ats: "ashby", slug: "snowflake" }
+  - { name: "Notion", ats: "ashby", slug: "notion" }
+  - { name: "Ramp", ats: "ashby", slug: "ramp" }
+  - { name: "Anthropic", ats: "ashby", slug: "anthropic" }
+  - { name: "Linear", ats: "ashby", slug: "linear" }
+  - { name: "Perplexity", ats: "ashby", slug: "perplexity" }
+
+  # Lever Boards
+  - { name: "Spotify", ats: "lever", slug: "spotify" }
+  - { name: "Palantir", ats: "lever", slug: "palantir" }
